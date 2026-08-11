@@ -1,0 +1,205 @@
+{
+  "snapshot_date": "2025-01-05",
+  "customers": [
+    {
+      "customer_id": 1,
+      "first_name": "Jan",
+      "last_name": "Novak",
+      "email": "jan.novak1@example.com",
+      "city": "Prague",
+      "country": "Czechia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-01-01"
+    },
+    {
+      "customer_id": 2,
+      "first_name": "Petr",
+      "last_name": "Svoboda",
+      "email": "petr.svoboda2@example.com",
+      "city": "Brno",
+      "country": "Czechia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-02-04"
+    },
+    {
+      "customer_id": 3,
+      "first_name": "Eva",
+      "last_name": "Novotny",
+      "email": "eva.novotny3@example.com",
+      "city": "Ostrava",
+      "country": "Czechia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-03-07"
+    },
+    {
+      "customer_id": 4,
+      "first_name": "Lucie",
+      "last_name": "Dvorak",
+      "email": "lucie.dvorak4@example.com",
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-04-10"
+    },
+    {
+      "customer_id": 5,
+      "first_name": "Tomas",
+      "last_name": "Cerny",
+      "email": "tomas.cerny5@example.com",
+      "city": "Kosice",
+      "country": "Slovakia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-05-13"
+    },
+    {
+      "customer_id": 6,
+      "first_name": "Anna",
+      "last_name": "Prochazka",
+      "email": "anna.prochazka6@example.com",
+      "city": "Vienna",
+      "country": "Austria",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-06-16"
+    },
+    {
+      "customer_id": 7,
+      "first_name": "Martin",
+      "last_name": "Kucera",
+      "email": "martin.kucera7@example.com",
+      "city": "Berlin",
+      "country": "Germany",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-07-19"
+    },
+    {
+      "customer_id": 8,
+      "first_name": "Katerina",
+      "last_name": "Vesely",
+      "email": "katerina.vesely8@example.com",
+      "city": "Munich",
+      "country": "Germany",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-08-22"
+    },
+    {
+      "customer_id": 9,
+      "first_name": "Pavel",
+      "last_name": "Horak",
+      "email": "pavel.horak9@example.com",
+      "city": "Krakow",
+      "country": "Poland",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-09-25"
+    },
+    {
+      "customer_id": 10,
+      "first_name": "Jana",
+      "last_name": "Nemec",
+      "email": "jana.nemec10@example.com",
+      "city": "Warsaw",
+      "country": "Poland",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-10-01"
+    },
+    {
+      "customer_id": 11,
+      "first_name": "Michal",
+      "last_name": "Marek",
+      "email": "michal.marek11@example.com",
+      "city": "Prague",
+      "country": "Czechia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-11-04"
+    },
+    {
+      "customer_id": 12,
+      "first_name": "Barbora",
+      "last_name": "Pokorny",
+      "email": "barbora.pokorny12@example.com",
+      "city": "Brno",
+      "country": "Czechia",
+      "loyalty_tier": "Bronze",
+      "registration_date": "2024-12-07"
+    },
+    {
+      "customer_id": 13,
+      "first_name": "David",
+      "last_name": "Pospisil",
+      "email": "david.pospisil13@example.com",
+      "city": "Ostrava",
+      "country": "Czechia",
+      "loyalty_tier": "Silver",
+      "registration_date": "2024-01-10"
+    },
+    {
+      "customer_id": 14,
+      "first_name": "Veronika",
+      "last_name": "Hajek",
+      "email": "veronika.hajek14@example.com",
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "loyalty_tier": "Silver",
+      "registration_date": "2024-02-13"
+    },
+    {
+      "customer_id": 15,
+      "first_name": "Ondrej",
+      "last_name": "Kral",
+      "email": "ondrej.kral15@example.com",
+      "city": "Kosice",
+      "country": "Slovakia",
+      "loyalty_tier": "Silver",
+      "registration_date": "2024-03-16"
+    },
+    {
+      "customer_id": 16,
+      "first_name": "Kristyna",
+      "last_name": "Jelinek",
+      "email": "kristyna.jelinek16@example.com",
+      "city": "Vienna",
+      "country": "Austria",
+      "loyalty_tier": "Silver",
+      "registration_date": "2024-04-19"
+    },
+    {
+      "customer_id": 17,
+      "first_name": "Filip",
+      "last_name": "Benes",
+      "email": "filip.benes17@example.com",
+      "city": "Berlin",
+      "country": "Germany",
+      "loyalty_tier": "Silver",
+      "registration_date": "2024-05-22"
+    },
+    {
+      "customer_id": 18,
+      "first_name": "Marketa",
+      "last_name": "Fiala",
+      "email": "marketa.fiala18@example.com",
+      "city": "Munich",
+      "country": "Germany",
+      "loyalty_tier": "Silver",
+      "registration_date": "2024-06-25"
+    },
+    {
+      "customer_id": 19,
+      "first_name": "Radek",
+      "last_name": "Sedlacek",
+      "email": "radek.sedlacek19@example.com",
+      "city": "Krakow",
+      "country": "Poland",
+      "loyalty_tier": "Gold",
+      "registration_date": "2024-07-01"
+    },
+    {
+      "customer_id": 20,
+      "first_name": "Simona",
+      "last_name": "Krejci",
+      "email": "simona.krejci20@example.com",
+      "city": "Warsaw",
+      "country": "Poland",
+      "loyalty_tier": "Gold",
+      "registration_date": "2024-08-04"
+    }
+  ]
+}
