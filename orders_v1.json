@@ -3,25 +3,43 @@
   "extract_to": "2025-01-31",
   "orders": [
     {
-      "order_id": 1020,
+      "order_id": 1003,
+      "customer_id": 3,
+      "product_id": 7,
+      "order_date": "2025-01-05",
+      "quantity": 2,
+      "unit_price": 156.54,
+      "status": "cancelled"
+    },
+    {
+      "order_id": 1021,
       "customer_id": 20,
       "product_id": 15,
       "order_date": "2025-01-05",
       "quantity": 3,
       "unit_price": 291.6,
-      "status": "Completed"
+      "status": "cancelled"
     },
     {
-      "order_id": 1031,
+      "order_id": 1033,
       "customer_id": 11,
       "product_id": 1,
       "order_date": "2025-01-05",
       "quantity": 2,
       "unit_price": 180.64,
-      "status": "Completed"
+      "status": "completed"
     },
     {
-      "order_id": 1018,
+      "order_id": 1002,
+      "customer_id": 4,
+      "product_id": 18,
+      "order_date": "2025-01-06",
+      "quantity": 1,
+      "unit_price": 181.23,
+      "status": "COMPLETED"
+    },
+    {
+      "order_id": 1019,
       "customer_id": 8,
       "product_id": 5,
       "order_date": "2025-01-06",
@@ -30,40 +48,31 @@
       "status": "Completed"
     },
     {
-      "order_id": 1002,
-      "customer_id": 18,
-      "product_id": 3,
-      "order_date": "2025-01-07",
-      "quantity": 4,
-      "unit_price": 19.21,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1014,
+      "order_id": 1015,
       "customer_id": 8,
       "product_id": 2,
       "order_date": "2025-01-07",
       "quantity": 3,
       "unit_price": 126.33,
-      "status": "Completed"
+      "status": "completed"
     },
     {
-      "order_id": 1025,
-      "customer_id": 1,
-      "product_id": 20,
+      "order_id": 1024,
+      "customer_id": 9,
+      "product_id": 17,
       "order_date": "2025-01-08",
-      "quantity": 3,
-      "unit_price": 151.69,
-      "status": "Completed"
+      "quantity": 2,
+      "unit_price": 157.22,
+      "status": "Cancelled"
     },
     {
-      "order_id": 1037,
+      "order_id": 1039,
       "customer_id": 2,
       "product_id": 13,
       "order_date": "2025-01-08",
       "quantity": 3,
       "unit_price": 242.16,
-      "status": "Completed"
+      "status": "completed"
     },
     {
       "order_id": 1001,
@@ -72,82 +81,109 @@
       "order_date": "2025-01-09",
       "quantity": 3,
       "unit_price": 81.01,
-      "status": "Completed"
+      "status": "Cancelled"
     },
     {
-      "order_id": 1038,
+      "order_id": 1005,
+      "customer_id": 1,
+      "product_id": 6,
+      "order_date": "2025-01-09",
+      "quantity": 4,
+      "unit_price": 108.66,
+      "status": "Completed "
+    },
+    {
+      "order_id": 1029,
+      "customer_id": 5,
+      "product_id": 5,
+      "order_date": "2025-01-10",
+      "quantity": 4,
+      "unit_price": 284.58,
+      "status": "Shipped "
+    },
+    {
+      "order_id": 1040,
       "customer_id": 7,
       "product_id": 7,
       "order_date": "2025-01-10",
       "quantity": 4,
       "unit_price": 50.64,
-      "status": "Completed"
+      "status": " Shipped"
     },
     {
-      "order_id": 1005,
-      "customer_id": 6,
-      "product_id": 14,
-      "order_date": "2025-01-11",
-      "quantity": 3,
-      "unit_price": 90.57,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1033,
+      "order_id": 1035,
       "customer_id": 17,
       "product_id": 8,
       "order_date": "2025-01-11",
       "quantity": 3,
       "unit_price": 203.99,
-      "status": "Cancelled"
+      "status": "Cancelled "
     },
     {
       "order_id": 1009,
-      "customer_id": 2,
-      "product_id": 8,
+      "customer_id": 19,
+      "product_id": 7,
       "order_date": "2025-01-12",
-      "quantity": 3,
-      "unit_price": 295.7,
+      "quantity": 1,
+      "unit_price": 23.28,
+      "status": "shipped"
+    },
+    {
+      "order_id": 1012,
+      "customer_id": 3,
+      "product_id": 20,
+      "order_date": "2025-01-12",
+      "quantity": 2,
+      "unit_price": 164.89,
       "status": "Completed"
     },
     {
-      "order_id": 1030,
+      "order_id": 1027,
+      "customer_id": 4,
+      "product_id": 12,
+      "order_date": "2025-01-12",
+      "quantity": 3,
+      "unit_price": 79.43,
+      "status": "cancelled"
+    },
+    {
+      "order_id": 1032,
       "customer_id": 15,
       "product_id": 17,
       "order_date": "2025-01-12",
       "quantity": 4,
       "unit_price": 45.08,
-      "status": "Completed"
+      "status": "COMPLETED"
     },
     {
-      "order_id": 1032,
+      "order_id": 1022,
+      "customer_id": 4,
+      "product_id": 18,
+      "order_date": "2025-01-15",
+      "quantity": 3,
+      "unit_price": 232.88,
+      "status": " Completed"
+    },
+    {
+      "order_id": 1034,
       "customer_id": 2,
       "product_id": 8,
       "order_date": "2025-01-15",
       "quantity": 1,
       "unit_price": 272.56,
-      "status": "Completed"
+      "status": " Completed"
     },
     {
       "order_id": 1006,
-      "customer_id": 4,
-      "product_id": 3,
+      "customer_id": 11,
+      "product_id": 4,
       "order_date": "2025-01-16",
-      "quantity": 4,
-      "unit_price": 38.04,
-      "status": "Cancelled"
+      "quantity": 1,
+      "unit_price": 120.17,
+      "status": "Shipped"
     },
     {
-      "order_id": 1010,
-      "customer_id": 13,
-      "product_id": 9,
-      "order_date": "2025-01-16",
-      "quantity": 4,
-      "unit_price": 194.34,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1035,
+      "order_id": 1037,
       "customer_id": 7,
       "product_id": 4,
       "order_date": "2025-01-16",
@@ -156,70 +192,52 @@
       "status": "Shipped"
     },
     {
-      "order_id": 1007,
-      "customer_id": 9,
-      "product_id": 2,
-      "order_date": "2025-01-17",
-      "quantity": 4,
-      "unit_price": 165.5,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1012,
-      "customer_id": 20,
-      "product_id": 6,
-      "order_date": "2025-01-17",
-      "quantity": 2,
-      "unit_price": 57.38,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1015,
+      "order_id": 1016,
       "customer_id": 19,
       "product_id": 11,
       "order_date": "2025-01-17",
       "quantity": 2,
       "unit_price": 200.07,
-      "status": "Shipped"
+      "status": " Cancelled"
     },
     {
-      "order_id": 1017,
-      "customer_id": 9,
-      "product_id": 19,
+      "order_id": 1018,
+      "customer_id": 18,
+      "product_id": 9,
       "order_date": "2025-01-17",
       "quantity": 4,
       "unit_price": 270.36,
-      "status": "Completed"
+      "status": "Shipped"
     },
     {
-      "order_id": 1019,
+      "order_id": 1020,
       "customer_id": 5,
       "product_id": 6,
       "order_date": "2025-01-17",
       "quantity": 4,
       "unit_price": 182.95,
-      "status": "Shipped"
+      "status": "SHIPPED"
     },
     {
-      "order_id": 1029,
-      "customer_id": 7,
-      "product_id": 18,
-      "order_date": "2025-01-17",
-      "quantity": 2,
-      "unit_price": 216.75,
-      "status": "Completed"
+      "order_id": 1010,
+      "customer_id": 3,
+      "product_id": 8,
+      "order_date": "2025-01-19",
+      "quantity": 1,
+      "unit_price": 120.23,
+      "status": " Cancelled"
     },
     {
-      "order_id": 1021,
+      "order_id": 1026,
       "customer_id": 18,
-      "product_id": 9,
-      "order_date": "2025-01-18",
-      "quantity": 3,
-      "unit_price": 42.34,
-      "status": "Completed"
+      "product_id": 17,
+      "order_date": "2025-01-20",
+      "quantity": 1,
+      "unit_price": 183.68,
+      "status": "COMPLETED"
     },
     {
-      "order_id": 1034,
+      "order_id": 1036,
       "customer_id": 5,
       "product_id": 19,
       "order_date": "2025-01-20",
@@ -228,139 +246,139 @@
       "status": "Shipped"
     },
     {
-      "order_id": 1023,
-      "customer_id": 17,
-      "product_id": 4,
-      "order_date": "2025-01-21",
-      "quantity": 3,
-      "unit_price": 254.07,
-      "status": "Cancelled"
-    },
-    {
-      "order_id": 1016,
-      "customer_id": 5,
+      "order_id": 1007,
+      "customer_id": 20,
       "product_id": 9,
       "order_date": "2025-01-22",
-      "quantity": 2,
-      "unit_price": 81.51,
+      "quantity": 1,
+      "unit_price": 221.61,
+      "status": "Completed"
+    },
+    {
+      "order_id": 1030,
+      "customer_id": 17,
+      "product_id": 20,
+      "order_date": "2025-01-22",
+      "quantity": 4,
+      "unit_price": 289.66,
       "status": "Cancelled"
     },
     {
-      "order_id": 1024,
+      "order_id": 1004,
       "customer_id": 7,
-      "product_id": 5,
-      "order_date": "2025-01-22",
+      "product_id": 18,
+      "order_date": "2025-01-23",
+      "quantity": 4,
+      "unit_price": 73.92,
+      "status": " Shipped"
+    },
+    {
+      "order_id": 1008,
+      "customer_id": 13,
+      "product_id": 3,
+      "order_date": "2025-01-24",
       "quantity": 3,
-      "unit_price": 231.12,
+      "unit_price": 250.52,
+      "status": "SHIPPED"
+    },
+    {
+      "order_id": 1013,
+      "customer_id": 15,
+      "product_id": 13,
+      "order_date": "2025-01-25",
+      "quantity": 3,
+      "unit_price": 296.95,
       "status": "Cancelled"
     },
     {
-      "order_id": 1027,
-      "customer_id": 3,
-      "product_id": 16,
-      "order_date": "2025-01-22",
-      "quantity": 1,
-      "unit_price": 293.61,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1039,
-      "customer_id": 15,
-      "product_id": 8,
-      "order_date": "2025-01-22",
-      "quantity": 1,
-      "unit_price": 138.5,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1026,
-      "customer_id": 10,
-      "product_id": 8,
-      "order_date": "2025-01-23",
-      "quantity": 1,
-      "unit_price": 79.84,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1028,
-      "customer_id": 5,
-      "product_id": 16,
-      "order_date": "2025-01-24",
-      "quantity": 2,
-      "unit_price": 86.86,
+      "order_id": 1031,
+      "customer_id": 7,
+      "product_id": 10,
+      "order_date": "2025-01-25",
+      "quantity": 4,
+      "unit_price": 298.58,
       "status": "Shipped"
     },
     {
-      "order_id": 1036,
+      "order_id": 1038,
       "customer_id": 14,
       "product_id": 15,
       "order_date": "2025-01-25",
       "quantity": 1,
       "unit_price": 205.27,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1003,
-      "customer_id": 8,
-      "product_id": 17,
-      "order_date": "2025-01-27",
-      "quantity": 1,
-      "unit_price": 172.75,
-      "status": "Cancelled"
-    },
-    {
-      "order_id": 1008,
-      "customer_id": 18,
-      "product_id": 10,
-      "order_date": "2025-01-27",
-      "quantity": 3,
-      "unit_price": 177.42,
-      "status": "Completed"
+      "status": "COMPLETED"
     },
     {
       "order_id": 1011,
       "customer_id": 12,
-      "product_id": 12,
-      "order_date": "2025-01-27",
-      "quantity": 2,
-      "unit_price": 204.34,
-      "status": "Completed"
+      "product_id": 6,
+      "order_date": "2025-01-26",
+      "quantity": 3,
+      "unit_price": 113.02,
+      "status": "Shipped "
     },
     {
-      "order_id": 1013,
+      "order_id": 1017,
+      "customer_id": 15,
+      "product_id": 5,
+      "order_date": "2025-01-28",
+      "quantity": 3,
+      "unit_price": 50.48,
+      "status": "Cancelled "
+    },
+    {
+      "order_id": 1023,
+      "customer_id": 10,
+      "product_id": 14,
+      "order_date": "2025-01-28",
+      "quantity": 2,
+      "unit_price": 141.57,
+      "status": "Cancelled "
+    },
+    {
+      "order_id": 1014,
       "customer_id": 18,
       "product_id": 8,
       "order_date": "2025-01-29",
       "quantity": 3,
       "unit_price": 254.42,
-      "status": "Completed"
+      "status": "COMPLETED"
     },
     {
-      "order_id": 1022,
-      "customer_id": 15,
-      "product_id": 1,
+      "order_id": 1025,
+      "customer_id": 10,
+      "product_id": 17,
       "order_date": "2025-01-29",
-      "quantity": 3,
-      "unit_price": 291.84,
+      "quantity": 2,
+      "unit_price": 54.31,
       "status": "Completed"
     },
     {
-      "order_id": 1040,
-      "customer_id": 2,
-      "product_id": 18,
+      "order_id": 1028,
+      "customer_id": 3,
+      "product_id": 3,
       "order_date": "2025-01-29",
-      "quantity": 1,
-      "unit_price": 291.0,
-      "status": "Completed"
-    },
-    {
-      "order_id": 1004,
-      "customer_id": 14,
-      "product_id": 8,
-      "order_date": "2025-01-30",
       "quantity": 4,
-      "unit_price": 180.88,
-      "status": "Completed"
+      "unit_price": 246.64,
+      "status": " Cancelled"
+    },
+    {
+      "order_id": 1015,
+      "customer_id": 8,
+      "product_id": 2,
+      "order_date": "2025-01-07",
+      "quantity": 3,
+      "unit_price": 126.33,
+      "status": "completed"
+    },
+    {
+      "order_id": 1037,
+      "customer_id": 7,
+      "product_id": 4,
+      "order_date": "2025-01-16",
+      "quantity": 1,
+      "unit_price": 201.09,
+      "status": "Shipped"
     }
   ]
 }

@@ -7,7 +7,7 @@
       "last_name": "Novak",
       "email": "jan.novak1@example.com",
       "city": "Prague",
-      "country": "Czechia",
+      "country": "Czech Republic",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-01-01"
     },
@@ -16,8 +16,8 @@
       "first_name": "Petr",
       "last_name": "Svoboda",
       "email": "petr.svoboda2@example.com",
-      "city": "Brno",
-      "country": "Czechia",
+      "city": "brno",
+      "country": "CZ",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-02-04"
     },
@@ -26,8 +26,8 @@
       "first_name": "Eva",
       "last_name": "Novotny",
       "email": "eva.novotny3@example.com",
-      "city": "Ostrava",
-      "country": "Czechia",
+      "city": "  Ostrava  ",
+      "country": "czechia",
       "loyalty_tier": "Silver",
       "registration_date": "2024-03-07"
     },
@@ -37,7 +37,7 @@
       "last_name": "Dvorak",
       "email": "lucie.dvorak4@example.com",
       "city": "Bratislava",
-      "country": "Slovakia",
+      "country": "SK",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-04-10"
     },
@@ -47,7 +47,7 @@
       "last_name": "Cerny",
       "email": "tomas.cerny5@example.com",
       "city": "Kosice",
-      "country": "Slovakia",
+      "country": "slovakia",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-05-13"
     },
@@ -56,7 +56,7 @@
       "first_name": "Anna",
       "last_name": "Prochazka",
       "email": "anna.prochazka6@example.com",
-      "city": "Vienna",
+      "city": "VIENNA",
       "country": "Austria",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-06-16"
@@ -67,7 +67,7 @@
       "last_name": "Kucera",
       "email": "martin.kucera7@example.com",
       "city": "Berlin",
-      "country": "Germany",
+      "country": "DE",
       "loyalty_tier": "Gold",
       "registration_date": "2024-07-19"
     },
@@ -77,7 +77,7 @@
       "last_name": "Vesely",
       "email": "katerina.vesely8@example.com",
       "city": "Munich",
-      "country": "Germany",
+      "country": "germany",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-08-22"
     },
@@ -86,7 +86,7 @@
       "first_name": "Pavel",
       "last_name": "Horak",
       "email": "pavel.horak9@example.com",
-      "city": "Krakow",
+      "city": "KRAKOW",
       "country": "Poland",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-09-25"
@@ -96,14 +96,14 @@
       "first_name": "Jana",
       "last_name": "Nemec",
       "email": "jana.nemec10@example.com",
-      "city": "Warsaw",
-      "country": "Poland",
+      "city": "  Warsaw  ",
+      "country": "PL",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-10-01"
     },
     {
       "customer_id": 11,
-      "first_name": "Michal",
+      "first_name": " Michal",
       "last_name": "Marek",
       "email": "michal.marek11@example.com",
       "city": "Vienna",
@@ -116,7 +116,7 @@
       "first_name": "Barbora",
       "last_name": "Pokorny",
       "email": "barbora.pokorny12@example.com",
-      "city": "Brno",
+      "city": "brno",
       "country": "Czechia",
       "loyalty_tier": "Bronze",
       "registration_date": "2024-12-07"
@@ -125,9 +125,9 @@
       "customer_id": 13,
       "first_name": "David",
       "last_name": "Pospisil",
-      "email": "david.pospisil13@example.com",
-      "city": "Ostrava",
-      "country": "Czechia",
+      "email": "DAVID.POSPISIL13@EXAMPLE.COM",
+      "city": "  Ostrava  ",
+      "country": "Czech Republic",
       "loyalty_tier": "Silver",
       "registration_date": "2024-01-10"
     },
@@ -137,7 +137,7 @@
       "last_name": "Hajek",
       "email": "veronika.hajek14@example.com",
       "city": "Bratislava",
-      "country": "Slovakia",
+      "country": "slovakia",
       "loyalty_tier": "Silver",
       "registration_date": "2024-02-13"
     },
@@ -147,7 +147,7 @@
       "last_name": "Kral",
       "email": "ondrej.kral15@example.com",
       "city": "Berlin",
-      "country": "Germany",
+      "country": "DE",
       "loyalty_tier": "Silver",
       "registration_date": "2024-03-16"
     },
@@ -156,7 +156,7 @@
       "first_name": "Kristyna",
       "last_name": "Jelinek",
       "email": "kristyna.jelinek16@example.com",
-      "city": "Vienna",
+      "city": "VIENNA",
       "country": "Austria",
       "loyalty_tier": "Silver",
       "registration_date": "2024-04-19"
@@ -167,7 +167,7 @@
       "last_name": "Benes",
       "email": "filip.benes17@example.com",
       "city": "Berlin",
-      "country": "Germany",
+      "country": "germany",
       "loyalty_tier": "Silver",
       "registration_date": "2024-05-22"
     },
@@ -186,8 +186,8 @@
       "first_name": "Radek",
       "last_name": "Sedlacek",
       "email": "radek.sedlacek19@example.com",
-      "city": "Krakow",
-      "country": "Poland",
+      "city": "KRAKOW",
+      "country": "PL",
       "loyalty_tier": "Gold",
       "registration_date": "2024-07-01"
     },
@@ -196,8 +196,8 @@
       "first_name": "Simona",
       "last_name": "Krejci",
       "email": "simona.krejci20@example.com",
-      "city": "Warsaw",
-      "country": "Poland",
+      "city": "  Warsaw  ",
+      "country": " Poland",
       "loyalty_tier": "Gold",
       "registration_date": "2024-08-04"
     }
