@@ -1,0 +1,30 @@
+%%sql
+
+CREATE OR REPLACE TABLE lh_silver_technest.dbo.silver_customers
+USING DELTA
+AS
+SELECT  
+trim(initcap(city)) AS city,
+CASE WHEN trim(country) = 'PL' THEN 'Poland'
+    when (trim(country)  = 'CZ' OR trim(initcap(country)) = 'Czech Republic') then 'Czechia'
+    when trim(country) = 'SK' THEN 'Slovakia'
+    when trim(country) = 'DE' THEN 'Germany'
+    when trim(country) = 'AT' THEN 'Austria'
+else trim(initcap(country)) END AS country,
+id.customer_id,
+trim(lower(email)) as email,
+trim(first_name) as first_name,
+last_name, 
+loyalty_tier,
+cast (registration_date AS date) AS registration_date,
+cast (snapshot_date AS date) AS valid_from, --SCD2 dodaný sloupec
+cast (null as date) as valid_to, --scd2 dodaný sloupec - defaultně nastaveno na null
+true as is_current,  --scd2 dodaný sloupec, defaultně nastaveno na true
+load_timestamp,
+source_file
+from (
+    select *, 
+row_number() over (partition by customer_id order by registration_date) AS index
+from bronze_customers 
+) id
+where index = 1
