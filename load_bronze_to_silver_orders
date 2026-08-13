@@ -1,0 +1,24 @@
+%%sql
+
+-- load bronze to silver tabulky orders
+
+CREATE OR REPLACE TABLE lh_silver_technest.dbo.silver_orders
+USING DELTA
+AS
+SELECT
+    customer_id,
+    cast(order_date AS date) AS order_date,
+    order_id,
+    product_id,
+    quantity,
+    trim(initcap(status)) AS status,
+    unit_price,
+    load_timestamp,
+    source_file
+FROM 
+    (SELECT
+    *,
+    row_number() over (partition by order_id order by order_date) AS index
+     FROM bronze_orders
+    ) id
+WHERE index = 1
