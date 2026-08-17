@@ -1,0 +1,6 @@
+
+%%sql
+CREATE OR REPLACE TABLE lh_silver_technest.dbo.silver_products
+USING DELTA
+AS
+SELECT DISTINCT * FROM bronze_products_copyactivity
